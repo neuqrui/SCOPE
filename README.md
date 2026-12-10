@@ -231,13 +231,10 @@ This repository is released under the [Apache License 2.0](LICENSE). Upstream co
 If you use SCOPE in your research, please cite our [arXiv paper](https://arxiv.org/abs/2610.38391):
 
 ```bibtex
-@misc{liu2026scopeselectivecriticalsteponpolicy,
-      title={SCOPE: Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning},
-      author={Qirui Liu and Wei Cao and Yu Mi and Yichen Sun and Xuekun Zhang and Lei Liu and Yue Shen and Zhixuan Chu},
-      year={2026},
-      eprint={2610.38391},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2610.38391},
+@article{liu2026scope,
+  title={SCOPE: Selective Critical-Step On-Policy Self-Distillation for Agentic Reinforcement Learning},
+  author={Liu, Qirui and Cao, Wei and Mi, Yu and Sun, Yichen and Zhang, Xuekun and Liu, Lei and Shen, Yue and Chu, Zhixuan},
+  journal={arXiv preprint arXiv:2610.38391},
+  year={2026}
 }
 ```
