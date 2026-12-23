@@ -1,0 +1,135 @@
+1
+00:00:00,467 --> 00:00:02,700
+When an AI agent fails a task,
+
+2
+00:00:02,700 --> 00:00:04,867
+which decision should it learn from?
+
+3
+00:00:05,100 --> 00:00:08,600
+Say you ask it to buy a medium jacket.
+
+4
+00:00:08,767 --> 00:00:11,900
+It finds the right jacket, but picks a large.
+
+5
+00:00:12,233 --> 00:00:14,933
+The whole shopping trip counts as a failure.
+
+6
+00:00:15,000 --> 00:00:16,700
+That single reward can’t tell
+
+7
+00:00:16,700 --> 00:00:18,900
+a good search from a bad choice.
+
+8
+00:00:19,167 --> 00:00:21,933
+So, should we tell it to check the size?
+
+9
+00:00:22,033 --> 00:00:24,233
+If we give that advice at every step,
+
+10
+00:00:24,233 --> 00:00:26,800
+it can change how the agent searches, too.
+
+11
+00:00:27,100 --> 00:00:30,467
+With SCOPE, the agent looks back at its own actions.
+
+12
+00:00:30,800 --> 00:00:32,267
+It spots the mistake
+
+13
+00:00:32,267 --> 00:00:34,700
+and writes a reminder to check the size,
+
+14
+00:00:34,700 --> 00:00:36,567
+just for that decision.
+
+15
+00:00:37,067 --> 00:00:40,233
+Now the same model plays two roles.
+
+16
+00:00:40,467 --> 00:00:42,533
+The student sees the shopping history.
+
+17
+00:00:42,633 --> 00:00:44,767
+The teacher also sees the reminder.
+
+18
+00:00:44,900 --> 00:00:46,800
+The teacher scores “large” lower,
+
+19
+00:00:46,800 --> 00:00:49,233
+so a small update discourages that choice.
+
+20
+00:00:49,400 --> 00:00:52,100
+What if two attempts both get the order right?
+
+21
+00:00:52,233 --> 00:00:54,033
+The one that takes five turns
+
+22
+00:00:54,033 --> 00:00:56,733
+earns a bigger bonus than the one that takes eight.
+
+23
+00:00:56,900 --> 00:00:59,333
+SCOPE combines that bonus and the task reward
+
+24
+00:00:59,333 --> 00:01:01,067
+with the targeted correction.
+
+25
+00:01:01,133 --> 00:01:04,267
+Next time, the agent can act on its own,
+
+26
+00:01:04,267 --> 00:01:05,833
+without the reminder.
+
+27
+00:01:06,033 --> 00:01:08,100
+On unseen ALFWorld tasks,
+
+28
+00:01:08,100 --> 00:01:12,200
+success rose from 66.4% to 89.6%.
+
+29
+00:01:12,333 --> 00:01:16,667
+And the agent needed about 47% fewer turns.
+
+30
+00:01:17,100 --> 00:01:18,867
+On familiar ALFWorld tasks,
+
+31
+00:01:18,867 --> 00:01:21,733
+SCOPE reached 97.7% success.
+
+32
+00:01:21,900 --> 00:01:26,233
+On WebShop, it reached 85.2%.
+
+33
+00:01:27,133 --> 00:01:29,500
+To explore SCOPE, you’ll find the code,
+
+34
+00:01:29,500 --> 00:01:32,733
+models, and training curves on GitHub.

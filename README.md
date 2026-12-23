@@ -35,7 +35,11 @@
 
 ### SCOPE Project Overview
 
-https://github.com/user-attachments/assets/4f7395a4-f949-48ae-a8fc-fba9555e1573
+English narration and captions · Unmute to hear the explanation.
+
+https://github.com/user-attachments/assets/c8693e74-6616-4560-92d5-0a6b6c101bca
+
+[Download the 1080p video (1:34)](https://github.com/neuqrui/SCOPE/raw/refs/heads/main/assets/demo/scope-overview.mp4) · [English subtitles (SRT)](assets/demo/scope-overview.en.srt)
 
 <a id="overview"></a>
 
